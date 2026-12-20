@@ -1,12 +1,12 @@
 # ATS_Screener
 
-scores resumes against job descriptions by keyword coverage and frequency. zero bloat, built with python + streamlit.
+pdf/txt resume screener with tf-idf cosine similarity and keyword coverage on streamlit.
 
 ## what it does
-paste a job description and a resume, get an instant ats match percentage, matched vs missing keyword lists, and a frequency breakdown table.
+upload a pdf or txt resume (or paste text) against a job description to compute tf-idf cosine similarity, keyword coverage percentage, matched/missing keywords, and frequency counts.
 
 ## what's not working / current limits
-uses exact keyword tokenization rather than semantic embeddings or pdf file parsing—paste plain text directly.
+none—pdf parsing, tf-idf similarity, and keyword matching all run end-to-end.
 
 ## live app
 [https://anand0295-ats-screener-app-tj0of1.streamlit.app/](https://anand0295-ats-screener-app-tj0of1.streamlit.app/)
